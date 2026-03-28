@@ -4,7 +4,7 @@
 #include <string>
 using namespace std;
 
-// ==================== LINKED LIST CHAINING ====================
+
 class HashTableChaining {
 private:
     static const int SIZE = 10;
@@ -41,7 +41,7 @@ public:
     }
 };
 
-// ==================== QUADRATIC PROBING ====================
+
 class HashTableQuadratic {
 private:
     static const int SIZE = 10;
@@ -68,8 +68,8 @@ public:
         
         while (occupied[index]) {
             i++;
-            int newIndex = (index + i * i) % SIZE; // Quadratic probing: h(k,i) = (h(k) + i²) % m
-            if (newIndex == index) return false; // Full table
+            int newIndex = (index + i * i) % SIZE; 
+            if (newIndex == index) return false; 
             index = newIndex;
         }
         
@@ -99,7 +99,7 @@ int main() {
     
     cout << "=== HASH TABLE IMPLEMENTASI ===" << endl << endl;
     
-    // Insert ke Chaining
+    
     cout << "1. LINKED LIST CHAINING:" << endl;
     for (string name : names) {
         chaining.insert(name);
@@ -108,7 +108,7 @@ int main() {
     
     cout << "\n" << string(50, '=') << endl;
     
-    // Insert ke Quadratic
+    
     cout << "2. QUADRATIC PROBING:" << endl;
     for (string name : names) {
         quadratic.insert(name);
